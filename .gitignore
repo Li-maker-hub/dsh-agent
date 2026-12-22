@@ -1,0 +1,8 @@
+# Keep local experiments, build outputs, logs, traces and caches out of the repo.
+# Only allow the publishable project files listed below.
+*
+!.gitignore
+!README.md
+!requirements.txt
+!dsh.py
+!dsh.spec
